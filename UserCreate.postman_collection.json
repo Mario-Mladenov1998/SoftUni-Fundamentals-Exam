@@ -1,0 +1,249 @@
+{
+	"info": {
+		"_postman_id": "cbb0764c-e477-4e76-8154-91350ec1a90a",
+		"name": "UserCreate",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50446854",
+		"_collection_link": "https://mariobombata98-1950886.postman.co/workspace/IdeaCenterAPI~4a3b4f87-00d2-4aca-9548-afddbbbfa92a/collection/50446854-cbb0764c-e477-4e76-8154-91350ec1a90a?action=share&source=collection_link&creator=50446854"
+	},
+	"item": [
+		{
+			"name": "RegisterUser",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\r\n  \"userName\": \"mario_test_007\",\r\n   \"email\": \"mariomladenov1315@abv.com\",\r\n   \"password\": \"mirokonq123\",\r\n   \"rePassword\": \"mirokonq123\",\r\n   \"acceptedAgreement\": true\r\n\r\n}    \r\n    ",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://softuni-qa-loadbalancer-2137572849.eu-north-1.elb.amazonaws.com:84/api/User/Create",
+					"protocol": "http",
+					"host": [
+						"softuni-qa-loadbalancer-2137572849",
+						"eu-north-1",
+						"elb",
+						"amazonaws",
+						"com"
+					],
+					"port": "84",
+					"path": [
+						"api",
+						"User",
+						"Create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "User Authentication",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\r\n\"email\": \"mariomladenov1315@abv.com\",\r\n    \"password\": \"mirokonq123\"\r\n\r\n}\r\n\r\n \r\n    ",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://softuni-qa-loadbalancer-2137572849.eu-north-1.elb.amazonaws.com:84/api/User/Authentication",
+					"protocol": "http",
+					"host": [
+						"softuni-qa-loadbalancer-2137572849",
+						"eu-north-1",
+						"elb",
+						"amazonaws",
+						"com"
+					],
+					"port": "84",
+					"path": [
+						"api",
+						"User",
+						"Authentication"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all ideas",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJKd3RTZXJ2aWNlQWNjZXNzVG9rZW4iLCJqdGkiOiJjNDBiMDAzMy02MmQ2LTRhY2ItOWIwYS1kMTQzZTU5MTUxYzkiLCJpYXQiOiIxMi8wNy8yMDI1IDEyOjA4OjE1IiwiVXNlcklkIjoiOWVmMTU2OGMtYTQ3Yy00NWQ2LWM4M2UtMDhkZTMzMWMxMmM1IiwiRW1haWwiOiJtYXJpb21sYWRlbm92MTMxNUBhYnYuY29tIiwiVXNlck5hbWUiOiJtYXJpb190ZXN0XzAwNyIsImV4cCI6MTc2NTEzMDg5NSwiaXNzIjoiSWRlYUNlbnRlcl9BcHBfU29mdFVuaSIsImF1ZCI6IklkZWFDZW50ZXJfV2ViQVBJX1NvZnRVbmkifQ.1is-u0Qjn5KE-52nF7yXALKIkEkbg_Zgk30XKT7MECE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://softuni-qa-loadbalancer-2137572849.eu-north-1.elb.amazonaws.com:84/api/Idea/All",
+					"protocol": "http",
+					"host": [
+						"softuni-qa-loadbalancer-2137572849",
+						"eu-north-1",
+						"elb",
+						"amazonaws",
+						"com"
+					],
+					"port": "84",
+					"path": [
+						"api",
+						"Idea",
+						"All"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Idea",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJKd3RTZXJ2aWNlQWNjZXNzVG9rZW4iLCJqdGkiOiJjNDBiMDAzMy02MmQ2LTRhY2ItOWIwYS1kMTQzZTU5MTUxYzkiLCJpYXQiOiIxMi8wNy8yMDI1IDEyOjA4OjE1IiwiVXNlcklkIjoiOWVmMTU2OGMtYTQ3Yy00NWQ2LWM4M2UtMDhkZTMzMWMxMmM1IiwiRW1haWwiOiJtYXJpb21sYWRlbm92MTMxNUBhYnYuY29tIiwiVXNlck5hbWUiOiJtYXJpb190ZXN0XzAwNyIsImV4cCI6MTc2NTEzMDg5NSwiaXNzIjoiSWRlYUNlbnRlcl9BcHBfU29mdFVuaSIsImF1ZCI6IklkZWFDZW50ZXJfV2ViQVBJX1NvZnRVbmkifQ.1is-u0Qjn5KE-52nF7yXALKIkEkbg_Zgk30XKT7MECE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"title\": \"My first idea\",\r\n    \"description\": \"This is a test idea created in Postman.\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://softuni-qa-loadbalancer-2137572849.eu-north-1.elb.amazonaws.com:84/api/Idea/Create",
+					"protocol": "http",
+					"host": [
+						"softuni-qa-loadbalancer-2137572849",
+						"eu-north-1",
+						"elb",
+						"amazonaws",
+						"com"
+					],
+					"port": "84",
+					"path": [
+						"api",
+						"Idea",
+						"Create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Edit Idea",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJKd3RTZXJ2aWNlQWNjZXNzVG9rZW4iLCJqdGkiOiJjNDBiMDAzMy02MmQ2LTRhY2ItOWIwYS1kMTQzZTU5MTUxYzkiLCJpYXQiOiIxMi8wNy8yMDI1IDEyOjA4OjE1IiwiVXNlcklkIjoiOWVmMTU2OGMtYTQ3Yy00NWQ2LWM4M2UtMDhkZTMzMWMxMmM1IiwiRW1haWwiOiJtYXJpb21sYWRlbm92MTMxNUBhYnYuY29tIiwiVXNlck5hbWUiOiJtYXJpb190ZXN0XzAwNyIsImV4cCI6MTc2NTEzMDg5NSwiaXNzIjoiSWRlYUNlbnRlcl9BcHBfU29mdFVuaSIsImF1ZCI6IklkZWFDZW50ZXJfV2ViQVBJX1NvZnRVbmkifQ.1is-u0Qjn5KE-52nF7yXALKIkEkbg_Zgk30XKT7MECE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"title\": \"My update idea\",\r\n    \"url\": \"https://pcsum.photos/300/200.jpg\",\r\n    \"description\": \"This idea was updated from Postman\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://softuni-qa-loadbalancer-2137572849.eu-north-1.elb.amazonaws.com:84/api/Idea/Edit?IdeaId=f06595bf-7d65-42f4-c907-08de336887dc",
+					"protocol": "http",
+					"host": [
+						"softuni-qa-loadbalancer-2137572849",
+						"eu-north-1",
+						"elb",
+						"amazonaws",
+						"com"
+					],
+					"port": "84",
+					"path": [
+						"api",
+						"Idea",
+						"Edit"
+					],
+					"query": [
+						{
+							"key": "IdeaId",
+							"value": "f06595bf-7d65-42f4-c907-08de336887dc"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete idea",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJKd3RTZXJ2aWNlQWNjZXNzVG9rZW4iLCJqdGkiOiJjNDBiMDAzMy02MmQ2LTRhY2ItOWIwYS1kMTQzZTU5MTUxYzkiLCJpYXQiOiIxMi8wNy8yMDI1IDEyOjA4OjE1IiwiVXNlcklkIjoiOWVmMTU2OGMtYTQ3Yy00NWQ2LWM4M2UtMDhkZTMzMWMxMmM1IiwiRW1haWwiOiJtYXJpb21sYWRlbm92MTMxNUBhYnYuY29tIiwiVXNlck5hbWUiOiJtYXJpb190ZXN0XzAwNyIsImV4cCI6MTc2NTEzMDg5NSwiaXNzIjoiSWRlYUNlbnRlcl9BcHBfU29mdFVuaSIsImF1ZCI6IklkZWFDZW50ZXJfV2ViQVBJX1NvZnRVbmkifQ.1is-u0Qjn5KE-52nF7yXALKIkEkbg_Zgk30XKT7MECE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://softuni-qa-loadbalancer-2137572849.eu-north-1.elb.amazonaws.com:84/api/Idea/Delete?IdeaId=f06595bf-7d65-42f4-c907-08de336887dc",
+					"protocol": "http",
+					"host": [
+						"softuni-qa-loadbalancer-2137572849",
+						"eu-north-1",
+						"elb",
+						"amazonaws",
+						"com"
+					],
+					"port": "84",
+					"path": [
+						"api",
+						"Idea",
+						"Delete"
+					],
+					"query": [
+						{
+							"key": "IdeaId",
+							"value": "f06595bf-7d65-42f4-c907-08de336887dc"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
